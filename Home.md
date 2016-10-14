@@ -40,7 +40,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
     -  (void)bkmExpressDidCompletePairing; //Success 
 
-    -  (void)bkmExpressDidCancel;; //Cancel
+    -  (void)bkmExpressDidCancel; //Cancel
 
 ###ÖRNEK KULLANIM
       
