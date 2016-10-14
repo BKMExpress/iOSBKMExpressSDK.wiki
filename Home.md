@@ -57,7 +57,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 }
 
 
-   #pragma Pairing delegate methods
+
 
   - (void)bkmExpressPairingDidComplete{
     NSLog(@"Successful pairing");
