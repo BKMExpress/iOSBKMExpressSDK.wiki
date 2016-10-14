@@ -36,17 +36,19 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 * BKMExpress SDK arayüzlerinden geri haber alabilmek için BKMExpressPairingDelegate ve BKMExpressPaymentDelegate protokollerinin kullanılması gerekmektedir.
 
 
-###<BKMExpressPairingDelegate>
-
-    -  (void)bkmExpressDidCompletePairing; //Success 
-
-    -  (void)bkmExpressDidCancel; //Cancel
-
 ### BKMExpressPairingDelegate
 
     -  (void)bkmExpressDidCompletePairing; //Success 
 
     -  (void)bkmExpressDidCancel; //Cancel
+
+### BKMExpressPaymentDelegate
+
+    -  (void)bkmExpressPaymentDidComplete; //Success 
+
+    -  (void)bkmExpressPaymentDidCancel; //Cancel
+
+    -  (void)bkmExpressPaymentDidFail:(NSError *)error; //Fail
 
 ###ÖRNEK KULLANIM
       
