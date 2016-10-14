@@ -36,7 +36,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 * BKMExpress SDK arayüzlerinden geri haber alabilmek için BKMExpressPairingDelegate ve BKMExpressPaymentDelegate protokollerinin kullanılması gerekmektedir.
 
 
-### BKMExpressPairingDelegate
+###<BKMExpressPairingDelegate>
 
     -  (void)bkmExpressDidCompletePairing; //Success 
 
