@@ -73,12 +73,12 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
        NSLog(@"Successful payment");
     }
 
-    - (void)bkmExpressPaymentDidCancel{
-       NSLog(@"Payment is canceled by user");
-    }
-
     - (void)bkmExpressPaymentDidFail:(NSError *)error{
        NSLog(@"An error has occurred on payment = %@", error.localizedDescription);
+    }
+
+    - (void)bkmExpressPaymentDidCancel{
+       NSLog(@"Payment is canceled by user");
     }
 
 
