@@ -51,24 +51,24 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
     @interface ViewController () <BKMExpressPairingDelegate>
 
   - (IBAction)tapPairButton:(id)sender {
-    BKMExpressPairViewController *vc = [[BKMExpressPairViewController alloc] initWithToken:QUICK_PAY_TOKEN withApiKey:BKM_EXPRESS_SDK_API_KEY delegate:self];
+    BKMExpressPairViewController *vc = [[BKMExpressPairViewController alloc] initWithToken:QUICK_PAY_TOKEN  withApiKey:BKM_EXPRESS_SDK_API_KEY delegate:self];
     [vc setEnableDebugMode:YES];
     [self presentViewController:vc animated:YES completion:nil];
 }
 
 
-#pragma Pairing delegate methods
+   #pragma Pairing delegate methods
 
-- (void)bkmExpressPairingDidComplete{
+  - (void)bkmExpressPairingDidComplete{
     NSLog(@"Successful pairing");
-}
+  }
 
-- (void)bkmExpressPairingDidFail:(NSError *)error{
+  - (void)bkmExpressPairingDidFail:(NSError *)error{
     NSLog(@"An error has occurred on card pairing = %@",error.localizedDescription);
-}
+  }
 
-- (void)bkmExpressPairingDidCancel{
+  - (void)bkmExpressPairingDidCancel{
     NSLog(@"Card pairing is canceled by user");
-}
+  }
 
 
