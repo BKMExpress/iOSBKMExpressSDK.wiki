@@ -38,9 +38,9 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
 ### BKMExpressPairingDelegate
 
-    -  (void)bkmExpressDidCompletePairing; //Success 
+    -  (void)bkmExpressPairingDidComplete; //Success 
 
-    -  (void)bkmExpressDidCancel; //Cancel
+    -  (void)bkmExpressPairingDidCancel; //Cancel
 
     -  (void)bkmExpressPairingDidFail:(NSError *)error; //Fail
 
