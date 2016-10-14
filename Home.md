@@ -42,6 +42,8 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
     -  (void)bkmExpressDidCancel; //Cancel
 
+    -  (void)bkmExpressPairingDidFail:(NSError *)error; //Fail
+
 ### BKMExpressPaymentDelegate
 
     -  (void)bkmExpressPaymentDidComplete; //Success 
@@ -50,7 +52,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
     -  (void)bkmExpressPaymentDidFail:(NSError *)error; //Fail
 
-###ÖRNEK KULLANIM
+###ÖRNEK ÖDEME AKIŞI KULLANIMI
       
 
     #define BKM_EXPRESS_SDK_API_KEY @"given by BKM"
@@ -79,7 +81,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
 
 
-###ÖRNEK KULLANIM2
+###ÖRNEK EŞLEŞME AKIŞI KULLANIMI
       
 
     #define BKM_EXPRESS_SDK_API_KEY @"given by BKM"
