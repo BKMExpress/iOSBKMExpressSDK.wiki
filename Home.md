@@ -33,7 +33,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
 * Eklenecek uygulamanın Build Settings ayarlarından Other Linker Flags anahtarına –ObjC değeri yazılmalıdır.
 
-* BKMExpress SDK arayüzlerinden geri haber alabilmek için BKMExpressPairingDelegate protokolunun kullanılması gerekmektedir.
+* BKMExpress SDK arayüzlerinden geri haber alabilmek için BKMExpressPairingDelegate ve BKMExpressPaymentDelegate protokollerinin kullanılması gerekmektedir.
 
 
 ###<BKMExpressPairingDelegate>
@@ -41,6 +41,14 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
     -  (void)bkmExpressDidCompletePairing; //Success 
 
     -  (void)bkmExpressDidCancel;; //Cancel
+
+###<BKMExpressPaymentDelegate>
+
+    - (void)bkmExpressPaymentDidComplete; //Success
+
+    - (void)bkmExpressPaymentDidCancel; //Cancel
+
+    - (void)bkmExpressPaymentDidFail:(NSError *)error; //Fail
               
 
 ###ÖRNEK KULLANIM
