@@ -1,5 +1,5 @@
 ##NE İŞE YARAR?
-> iOS Kart Eşleme SDK paketi, kullanıcının BKMExpress ile yapacağı hızlı ödemeler için, işyeri uygulamasından çıkmadan, kart eşleme seçeneği sunmaktadır.
+> BKM Express iOS SDK paketi, kullanıcının BKMExpress ile yapacağı ödemeler için, işyeri uygulamasından çıkmadan, kart eşleme ve güvenli ödeme yapma seçeneklerini sunmaktadır.
 
 ##SİSTEM GEREKSİNİMLERİ NELERDİR?
 
@@ -9,7 +9,7 @@
 ##NASIL ÇALIŞIR?
 
 Işyerleri BKM Express entegrasyonlarını tamamlayarak gerekli **API Key**lerini almalıdırlar. Bu API Key daha sonra
-iOS Kart Eşleme paketinin kullanılabilmesi için gerekmektedir. İşyeri servis uygulamaları, BKMExpress core servislerine bağlanarak kendileri için hazırlanan **TOKEN**'ı ve **API Key**'i sunulan methodlara parametrik olarak ileterek, Kart Ekleme akışı başlatılır.
+BKM Express iOS SDK paketinin kullanılabilmesi için gerekmektedir. İşyeri servis uygulamaları, BKMExpress core servislerine bağlanarak kendileri için hazırlanan **TOKEN**'ı ve **API Key**'i sunulan methodlara parametrik olarak ileterek, kart eşleştirme ve güvenli ödeme akışını başlatabilirler.
 
 ##ORTAMLAR
 
@@ -17,7 +17,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 * PROD
 * PREPROD
 
-**Her ortamın API KEY i diğerlerinden farklıdır. Debug mod aktif edildiğinde sdk preprod ortamına bağlanacaktır.**
+**Her ortamın API KEY i diğerlerinden farklıdır. Debug mod aktif edildiğinde SDK preprod ortamına bağlanacaktır.**
 
      [vc setEnableDebugMode:YES];
 
