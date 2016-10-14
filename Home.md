@@ -61,24 +61,26 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
     @interface ViewController () <BKMExpressPairingDelegate>
 
   
-    - (IBAction)tapPairButton:(id)sender {
-    BKMExpressPairViewController *vc = [[BKMExpressPairViewController alloc] initWithToken:QUICK_PAY_TOKEN  withApiKey:BKM_EXPRESS_SDK_API_KEY delegate:self];
-    [vc setEnableDebugMode:YES];
-    [self presentViewController:vc animated:YES completion:nil];
+    - (IBAction)tapPaymentButton:(id)sender {
+       BKMExpressPaymentViewController *vc = [[BKMExpressPaymentViewController alloc] initWithPaymentToken:PAYMENT_TOKEN withApiKey:BKM_EXPRESS_SDK_API_KEY delegate:self];
+       [vc setEnableDebugMode:YES];
+       [self presentViewController:vc animated:YES completion:nil];
     }
 
-    - (void)bkmExpressPairingDidComplete{
-      NSLog(@"Successful pairing");
-    }
-    
-    - (void)bkmExpressPairingDidFail:(NSError *)error{
-      NSLog(@"An error has occurred on card pairing = %@",error.localizedDescription);
+
+    #pragma Payment delegate methods
+
+    - (void)bkmExpressPaymentDidComplete{
+       NSLog(@"Successful payment");
     }
 
-    - (void)bkmExpressPairingDidCancel{
-      NSLog(@"Card pairing is canceled by user");
+    - (void)bkmExpressPaymentDidCancel{
+       NSLog(@"Payment is canceled by user");
     }
 
+    - (void)bkmExpressPaymentDidFail:(NSError *)error{
+       NSLog(@"An error has occurred on payment = %@", error.localizedDescription);
+    }
 
 
 ###ÖRNEK EŞLEŞME AKIŞI KULLANIMI
