@@ -67,7 +67,6 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
        [self presentViewController:vc animated:YES completion:nil];
     }
 
-
     #pragma Payment delegate methods
 
     - (void)bkmExpressPaymentDidComplete{
