@@ -42,15 +42,6 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
     -  (void)bkmExpressDidCancel;; //Cancel
 
-###<BKMExpressPaymentDelegate>
-
-    - (void)bkmExpressPaymentDidComplete; //Success
-
-    - (void)bkmExpressPaymentDidCancel; //Cancel
-
-    - (void)bkmExpressPaymentDidFail:(NSError *)error;; //Fail
-              
-
 ###ÖRNEK KULLANIM
       
 
