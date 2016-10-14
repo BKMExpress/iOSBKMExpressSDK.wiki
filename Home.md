@@ -57,7 +57,6 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
     [self presentViewController:vc animated:YES completion:nil];
     }
 
-
     - (void)bkmExpressPairingDidComplete{
       NSLog(@"Successful pairing");
     }
