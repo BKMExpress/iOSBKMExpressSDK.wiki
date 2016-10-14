@@ -55,10 +55,10 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 ###ÖRNEK ÖDEME AKIŞI KULLANIMI
       
 
-    #define BKM_EXPRESS_SDK_API_KEY @"given by BKM"
-    #define TOKEN @"token will be taken after the merchant integration"
+    #define BKM_EXPRESS_SDK_API_KEY @"Given by BKM"
+    #define PAYMENT_TOKEN @"Payment token will be given by BKM after the merchant integration"
 
-    @interface ViewController () <BKMExpressPairingDelegate>
+    @interface ViewController () <BKMExpressPaymentDelegate>
 
   
     - (IBAction)tapPaymentButton:(id)sender {
@@ -86,8 +86,8 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 ###ÖRNEK EŞLEŞME AKIŞI KULLANIMI
       
 
-    #define BKM_EXPRESS_SDK_API_KEY @"given by BKM"
-    #define TOKEN @"token will be taken after the merchant integration"
+    #define BKM_EXPRESS_SDK_API_KEY @"Given by BKM"
+    #define QUICK_PAY_TOKEN @"Quick pay token will be given by BKM after the merchant integration"
 
     @interface ViewController () <BKMExpressPairingDelegate>
 
