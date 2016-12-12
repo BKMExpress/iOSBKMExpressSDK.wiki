@@ -52,7 +52,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
     -  (void)bkmExpressPaymentDidFail:(NSError *)error; //Fail
 
-###ÖRNEK ÖDEME AKIŞI KULLANIMI
+###ÖRNEK OBJECTIVE-C ÖDEME AKIŞI KULLANIMI
       
 
     #define BKM_EXPRESS_SDK_API_KEY @"Given by BKM"
@@ -133,7 +133,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
     -  func bkmExpressPaymentDidFail(_ error: Error!) { //Fail
 
 
-###ÖRNEK ÖDEME AKIŞI KULLANIMI
+###ÖRNEK SWIFT ÖDEME AKIŞI KULLANIMI
       
     let kBKM_EXPRESS_SDK_API_KEY:String = "given by BKM"
     let kQUICK_PAY_TOKEN:String = "Quick pay token will be given by BKM after the merchant integration"
