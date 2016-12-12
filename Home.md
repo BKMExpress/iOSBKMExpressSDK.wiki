@@ -25,7 +25,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
 
 
-###IOS OBJECTIVE C SDK ENTEGRASYONU
+###IOS OBJECTIVE-C SDK ENTEGRASYONU
 
  SDK kullanmak için şu sıra ile uygulamaya eklenmelidir:
 
