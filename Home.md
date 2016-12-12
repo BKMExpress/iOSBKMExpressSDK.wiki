@@ -119,7 +119,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
 * BEX.bundle, include klasörü ve libBKMExpressSDK.a  dosyaları projeye eklenmelidir.
 
-* Objective C ile geliştiren SDK'yı kullanabilmek icin Bridge yapılmalıdır. Aşağıdaki adreste daha detaylı bilgi bulabilirsiniz
+* Objective C ile geliştiren SDK'yı kullanabilmek icin Bridge yapılmalıdır. Aşağıdaki adreste daha detaylı bilgiler bulabilirsiniz:
   https://developer.apple.com/library/content/documentation/Swift/Conceptual/BuildingCocoaApps/MixandMatch.html
 
 * Eklenecek uygulamanın Build Settings ayarlarından Other Linker Flags anahtarına –ObjC değeri yazılmalıdır.
