@@ -29,7 +29,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
  SDK kullanmak için şu sıra ile uygulamaya eklenmelidir:
 
-* Objective C ile geliştiren SDK'yı kullanabilmek icin **Bridge ** yapılmalıdır. Aşağıdaki adreste daha detaylı bilgi bulabilirsiniz
+* Objective C ile geliştiren SDK'yı kullanabilmek icin Bridge yapılmalıdır. Aşağıdaki adreste daha detaylı bilgi bulabilirsiniz
   https://developer.apple.com/library/content/documentation/Swift/Conceptual/BuildingCocoaApps/MixandMatch.html
 
 * BEX.bundle, include klasörü ve libBKMExpressSDK.a  dosyaları projeye eklenmelidir.
