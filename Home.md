@@ -126,7 +126,7 @@ Kart eşleme paketi iki farklı ortamda çalışmaktadır.
 
 ### BKMExpressPaymentDelegate
 
-    -  bkmExpressPaymentDidComplete(with posResult: BKMPOSResult!); //Success 
+    -  func bkmExpressPaymentDidComplete(with posResult: BKMPOSResult!); //Success 
 
     -  func bkmExpressPaymentDidCancel(); //Cancel
 
